@@ -78,15 +78,15 @@
 
 | 选项 | 说明 | 默认值 | 可选项 |
 | :------ | :------ | :------ | :------ |
-| **Target board** | 目标设备型号（构建对应固件） | `nanopct4` | `nanopct4` · `rock-5c` · `panther-x2` · `aml-s9xx-box` · `radxa-cubie-a5e` · `jp-tvbox` 自行添加 |
+| **Target board** | 目标设备型号 | `nanopct4` | `nanopct4` · `rock-5c` · `aml-s9xx-box` · `编辑添加`|
 | **Kernel branch** | 内核分支版本选择 | `current` | `current`（稳定版） · `edge`（测试版） · `vendor`（厂商定制版） |
-| **Linux release** | 系统发行版（Debian / Ubuntu） | `bookworm` | `bookworm`（Debian 12） · `trixie`（Debian 13） · `jammy`（Ubuntu 22.04） · `noble`（Ubuntu 24.04） |
-| **Build desktop** | 是否构建桌面版固件 | `no` | `yes`（带桌面环境） · `no`（纯命令行） |
-| **Build minimal** | 是否构建最小化系统 | `yes` | `yes`（轻量化） · `no`（完整系统） |
-| **Build with docker** | 是否使用 Docker 环境构建 | `no` | `yes`（容器构建） · `no`（本地构建） |
+| **Linux release** | 系统发行版 | `bookworm` | `bookworm`（Debian 12） · `trixie`（Debian 13） · `jammy`（Ubuntu 22.04） · `noble`（Ubuntu 24.04） |
+| **Build desktop** | 构建桌面版固件 | `no` | `yes`（带桌面环境） · `no`（纯命令行） |
+| **Build minimal** | 构建最小化系统 | `yes` | `yes`（轻量化） · `no`（完整系统） |
+| **Build with docker** | 使用 Docker 环境构建 | `no` | `yes`（容器构建） · `no`（本地构建） |
 | **Docker base image** | Docker 构建基础镜像 | `ubuntu:noble` | `ubuntu:jammy` · `ubuntu:noble` |
-| **Upload deb packages** | 是否上传 `.deb` 包 | `no` | `yes` · `no` |
-| **Apply patches** | 是否应用仓库内补丁 | `yes` | `yes`（应用补丁） · `no`（官方原版） |
+| **Upload deb packages** | 上传 `deb` 包 | `no` | `yes` · `no` |
+| **Apply patches** | 应用仓库内补丁 | `yes` | `yes`（应用补丁） · `no`（官方原版） |
 
 ---
 
