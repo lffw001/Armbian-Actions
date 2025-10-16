@@ -1,6 +1,6 @@
 # Armbian Actions
 
-通过 **GitHub Actions** 构建官方 Armbian 固件与内核
+通过 **GitHub Actions** 构建官方 **Armbian** 固件与内核
 
 ---
 
@@ -11,7 +11,7 @@
 ---
 
 ## 🖥️ 支持设备
-- 参考 Armbian 官方 [设备列表](https://github.com/armbian/build/tree/main/config/boards)
+- 参考 **Armbian** 官方 [设备列表](https://github.com/armbian/build/tree/main/config/boards)
 - 在 **Build-Armbian.yml** 中添加所需设备，实现构建固件
 
 ---
@@ -32,9 +32,9 @@
 
 ### Rock5C Lite
 - **系统优化**
-  - 移除 **U-Boot** 对 GPU 的检测，启用 GPU 节点
+  - 移除 **U-Boot** 对 **GPU** 的检测，启用 **GPU** 节点
   - 网络接口：`end*` → `eth0`
-- **风扇策略 (vendor)**
+- **风扇策略 ( BSP 内核 )**
   - ≥ 40°C → 40%
   - ≥ 50°C → 55%
   - ≥ 60°C → 75%
@@ -47,15 +47,15 @@
 
 ### Panther-X2
 - **CPU 频率**：2.0GHz
-- **多媒体支持**：vendor 固件支持 **Jellyfin 硬件转码**
+- **多媒体支持**：**vendor** 固件支持 **Jellyfin** 硬件转码
 - **网络接口**：`end*` → `eth0`
 
 ---
 
 ## 🔧 其他修改
 - 移除内核版本后缀信息
-- 补全 `cpuinfo` 中的 **model name** 信息
-- **Aml-s9xx-box** 固件默认适配 **斐讯 N1 盒子**（直接解压写入 U 盘即可）
+- 补全 **cpuinfo** 中的 **model name** 信息
+- **Aml-s9xx-box** 固件默认适配 **斐讯 N1 盒子** ( 直接解压写入 U 盘即可 )
 - 新增命令工具：
   - `armbian-apt`、`armbian-update`、`armbian-sync`
     - [功能截图](https://github.com/Zane-E/Armbian-Actions/blob/main/screenshot/screenshot.png)
@@ -67,11 +67,11 @@
 ---
 
 ## 📖 使用说明
-1. Fork 本仓库
+1. **Fork** 本仓库
 2. 编辑 **Build-Armbian.yml**，添加所需设备
-3. 触发 GitHub Actions 工作流，等待构建完成
-   - **Apply patches** 选项用于应用仓库中的补丁，若不启用，则生成官方原版固件
-4. 在 Releases 页面下载构建好的固件
+3. 触发 **GitHub Actions** 工作流，等待构建完成
+   - 选项**Apply patches**：启用后将应用仓库中的补丁；关闭则生成官方原版固件
+4. 在 **Releases** 页面下载构建好的固件
 
 ---
 
